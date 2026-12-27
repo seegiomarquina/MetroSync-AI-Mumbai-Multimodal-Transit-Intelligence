@@ -1,4 +1,4 @@
-# MetroSync AI
+# MetroSync 
 ### Multimodal Urban Transit Intelligence & Stochastic Route Optimization
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
